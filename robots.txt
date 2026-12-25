@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mingkong.dev/sitemap-index.xml
